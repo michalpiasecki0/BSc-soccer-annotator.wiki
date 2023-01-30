@@ -8,9 +8,14 @@ In order to use the application, it is necessary to have an account.
 
 To create an account, a name, a username, a password and an email address must be entered into the registration form. After clicking the _Submit_ button, the user account will be created.
 
+![register_user](https://user-images.githubusercontent.com/56127049/215365136-e110ef18-3f2d-4a03-ae65-5a9fe04fb9d8.gif)
+
+
 ### User login
 
 After entering correct username and password, and hitting the _Login_ button, the access to the annotation interface is granted.
+
+![login_user](https://user-images.githubusercontent.com/56127049/215365151-21cc3a84-b5fb-486d-bbc4-40d55237c1be.gif)
 
 ## Loading videos to annotate
 
